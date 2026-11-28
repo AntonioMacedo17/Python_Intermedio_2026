@@ -1,5 +1,12 @@
 # 828 mil personas viven a 5 km o menos de un incendio activo en el Perú
 
+### Resumen en 1 minuto
+- **Pregunta:** ¿cuántas personas viven a 1, 3 y 5 km de los incendios activos de esta semana, dónde están, y cuánto se quemó en Mazamari (Satipo, Junín)?
+- **Datos y fuentes:** focos NASA FIRMS VIIRS (14–21 oct 2026), Sentinel-2 L2A (Microsoft Planetary Computer), WorldPop 2020 (1 km) y límites INEI.
+- **Método:** agrupar focos (≤ 1 km y ≤ 48 h) en incendios, sumar la población de WorldPop en radios de 1, 3 y 5 km y medir el área quemada con dNBR ≥ 0,27.
+- **Resultado principal:** 827 672 personas (2,31 % del Perú) viven a ≤ 5 km de alguno de los 327 incendios de vegetación activos; en Mazamari se quemaron 112 ha con severidad moderada o alta.
+- **Cómo ejecutarlo:** `pip install -r requirements.txt` y luego, en `src/`, de `python 00_descargar.py` a `python 05_dashboard.py` en orden (sección "Cómo reproducir").
+
 **Tarea 3.1 · Ciencia de Datos con Python · Opción D: ¿A quién afecta? · Antonio Macedo**
 
 > **Corte de datos:** focos VIIRS del **14 oct 2026 05:14 UTC al 21 oct 2026 19:19 UTC** (14:19 h de Lima). Un incendio cuenta como *activo* si tuvo algún foco entre el 19 oct 19:19 y el 21 oct 19:19 UTC. Todos los datos se descargaron el **21 oct 2026**. Es una herramienta independiente: no reemplaza los reportes del COEN, INDECI, SERFOR ni SERNANP.

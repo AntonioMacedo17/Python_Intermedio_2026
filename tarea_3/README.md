@@ -2,6 +2,13 @@
 
 **Estructura tributaria, desigualdad y gasto social en el Perú frente a América Latina, la OCDE y los países nórdicos**
 
+### Resumen en 1 minuto
+- **Pregunta:** ¿cómo se compara la estructura tributaria del Perú con la de América Latina, la OCDE y los países nórdicos (2000–2024), y cómo se asocia con la desigualdad y el gasto social?
+- **Datos y fuentes:** OCDE (Global Revenue Statistics y SOCX), WID.world, Banco Mundial (WDI) y CEPALSTAT, descargados el 01/11/2026.
+- **Método:** indicadores de presión y composición tributaria; correlación de Spearman y correlación parcial entre países, controlando por el logaritmo del PIB per cápita (asociación, no causalidad).
+- **Resultado principal:** en 2023 la presión tributaria es 16.7 % del PIB (ALC: 21.5 %; OCDE: 33.7 %); entre 50 países, más presión tributaria se asocia con menor Gini (ρ parcial = −0.53).
+- **Cómo ejecutarlo:** `pip install -r requirements.txt`, luego `python scripts/obtener_datos.py`, `python scripts/procesar_datos.py`, `python scripts/analizar_datos.py` y `python -m http.server 8765 --directory web`.
+
 Tarea 3 · Diplomado QLAB, Python Intermedio 2026 · Antonio Macedo
 
 - **Dashboard:** https://antoniomacedo17.github.io/Python_Intermedio_2026/

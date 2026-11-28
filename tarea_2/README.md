@@ -1,5 +1,12 @@
 # Tarea 2 – Voces y documentos peruanos: del archivo escaneado al texto buscable
 
+### Resumen en 1 minuto
+- **Pregunta:** ¿pueden convertirse documentos escaneados y entrevistas en audio peruanas en un archivo de texto estructurado y buscable?
+- **Datos y fuentes:** 19 documentos (Wikimedia Commons) y 35 clips de audio en español, 36,7 min (Wikimedia Commons y OpenSLR 73), con licencias libres.
+- **Método:** OCR (PaddleOCR frente a Tesseract), ASR (faster-whisper small frente a Parakeet), seudonimización y extracción con Gemini; CER/WER frente a transcripciones manuales.
+- **Resultado principal:** Parakeet logra WER 0,286 (Whisper: 0,302); PaddleOCR, CER 0,024 en impresos; Gemini coincide con la auditoría humana en 17/20 casos (85 %).
+- **Cómo ejecutarlo:** `pip install -r requirements.txt && streamlit run app.py` (dashboard); el pipeline completo está en la sección 6.
+
 **Diplomado QLAB · Python Intermedio 2026 · Trabajo individual**
 Estudiante: Antonio Macedo
 

@@ -1,5 +1,12 @@
 # Tarea 4 · Agente de investigación socioeconómica (MCP del BCRP + Skills de ENAHO 2024)
 
+### Resumen en 1 minuto
+- **Pregunta:** ¿en qué contexto macroeconómico llegó el Perú a 2024 y qué tan desigual era su pobreza monetaria?
+- **Datos y fuentes:** API de series estadísticas del BCRP (inflación y PBI 2020-2024) y microdatos de la ENAHO 2024 del INEI (módulos 34 y 02).
+- **Método:** servidor MCP propio (`bcrp`, 4 herramientas) y tres skills que limpian, grafican y mapean la pobreza ponderada con `facpob07`; evaluación del agente con y sin MCP/skills en 10 preguntas.
+- **Resultado principal:** pobreza nacional de 27.53 % (dentro de 27.6 ± 0.1 pp); rural 39.44 % frente a urbana 24.74 %; con MCP y skills el agente acertó 9/10 preguntas, frente a 2/10 sin ellos.
+- **Cómo ejecutarlo:** `cd tarea_4`, `uv sync`, `uv run pytest -q` y los scripts de la sección 8.
+
 Ricardo Antonio Macedo Villegas · Diplomado QLAB, Python Intermedio 2026 · Issue
 [d2cml-ai/Data-Science-Python#201](https://github.com/d2cml-ai/Data-Science-Python/issues/201)
 
