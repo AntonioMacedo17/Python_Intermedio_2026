@@ -1,10 +1,15 @@
-# Publica el dashboard de la Tarea 3 (carpeta tarea_3/web) en GitHub Pages
-name: Dashboard Tarea 3 en GitHub Pages
+# Publica en GitHub Pages un sitio combinado:
+#   - tarea_3/web/              -> raíz del sitio (dashboard tributario, misma URL de siempre)
+#   - tarea_3_1/dashboard/index.html -> /incendios/ (reportaje de incendios)
+name: Sitio Python Intermedio en GitHub Pages
 
 on:
   push:
     branches: [main]
-    paths: ["tarea_3/web/**", ".github/workflows/pages-tarea3.yml"]
+    paths:
+      - "tarea_3/web/**"
+      - "tarea_3_1/dashboard/**"
+      - ".github/workflows/pages-tarea3.yml"
   workflow_dispatch:
 
 permissions:
@@ -25,8 +30,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Armar el sitio combinado en _site/
+        run: |
+          mkdir -p _site/incendios
+          cp -r tarea_3/web/. _site/
+          cp tarea_3_1/dashboard/index.html _site/incendios/index.html
+          ls -R _site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: tarea_3/web
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
