@@ -13,7 +13,7 @@
 
 **Reportaje publicado en Claude:** https://claude.ai/artifact/T85MK16ZAznqAeJEJFXoon (versión sin fondo satelital, porque la plataforma bloquea imágenes externas).
 
-**Dashboard (reportaje interactivo):** [`dashboard/index.html`](dashboard/index.html). Descárgalo y ábrelo con doble clic, o míralo en línea en [raw.githack](https://raw.githack.com/AntonioMacedo17/Python_Intermedio_2026/main/tarea_3_1/dashboard/index.html).
+**Dashboard (reportaje interactivo):** en línea en https://antoniomacedo17.github.io/Python_Intermedio_2026/incendios/ (GitHub Pages). También puedes descargar [`dashboard/index.html`](dashboard/index.html) y abrirlo con doble clic.
 
 ## La pregunta
 
